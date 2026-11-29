@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – Declutter</title>
+  <title>Privacy Policy – Keeplo</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -23,65 +23,103 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: February 28, 2026</p>
+<p class="updated">Last updated: November 29, 2026 (Keeplo 2.2)</p>
 
 <p>
-  <strong>Declutter – Photo Cleaner</strong> ("the App", "we", "us") is developed
-  by Abhinav Mathur. This Privacy Policy explains what information the App accesses,
-  how it is used, and your rights.
+  <strong>Keeplo – Photo Agent</strong> ("the App", "we", "us"), formerly Declutter – Photo Cleaner,
+  is developed by Abhinav Mathur. This Privacy Policy explains what the App accesses on your
+  iPhone, how it is used, and your choices. In short: your photos stay on your iPhone, the App has
+  no accounts, no ads and no tracking, and we run no servers that receive your data.
 </p>
 
-<h2>1. Information We Access</h2>
+<h2>1. Photos and videos</h2>
 <p>
-  The App requests access to your device's Photo Library (via Apple's
-  Photos framework) solely to display, sort, and delete photos and videos
-  at your explicit direction. <strong>We never upload, transmit, or share
-  any photos, videos, or metadata.</strong>
+  The App asks for access to your Photo Library (through Apple's Photos framework) to find
+  duplicates and similar shots, rank files by size, search your photos, build collages, cards and
+  reels, and delete, shrink or archive items at your direction. All analysis happens on your
+  iPhone. <strong>We never upload your photos, videos, thumbnails or their metadata to us.</strong>
+  Nothing is deleted without your approval, and deletions can be undone for a short time.
 </p>
 
-<h2>2. Data We Store on Your Device</h2>
-<p>The App stores the following data in <code>UserDefaults</code> on your device only:</p>
+<h2>2. On-device AI</h2>
+<p>
+  Search, the Cleanup Assistant and Studio use Apple's Vision framework and, on iPhones that support
+  it, Apple Intelligence on-device models. These run on your iPhone. On other iPhones the App uses
+  built-in rules instead. Your search text and Studio prompts are processed on the device and are
+  not sent to us or to any third-party AI service.
+</p>
+<p>
+  <strong>Search model download.</strong> To search photos by description, the App downloads its
+  search model (TinyCLIP, 85 to 120 MB) once from Hugging Face: the model from our own model page and
+  its matching text files from OpenAI's public CLIP page. This happens only over Wi-Fi while your
+  iPhone is charging, and every file is checked against a fixed fingerprint. It is a plain file
+  download: no photos, search text or personal data are sent. Like any website, Hugging Face receives
+  your IP address to deliver the files, under its own privacy policy. After that, search works offline.
+</p>
+
+<h2>2a. People (face grouping)</h2>
+<p>
+  The People feature uses Apple's Vision framework on your iPhone to group photos of the same face,
+  so you can name a person and search for them. Face data and the names you give are stored only in
+  the App's private storage on your device, protected by iOS file protection, and are never sent to
+  us or anyone else. You can delete all face data from the People screen at any time; this does not
+  change your photos.
+</p>
+
+<h2>2b. WhatsApp junk</h2>
+<p>
+  To find images WhatsApp saved to your library, the App reads each photo's album, date and camera
+  information and recognises text in the image, all on your iPhone. Nothing is sent anywhere.
+</p>
+
+<h2>3. Place names (Apple geocoding)</h2>
+<p>
+  Holiday Memories can show a place name for a trip. A built-in list of popular destinations is
+  checked first. If needed, the App asks Apple's geocoding service (part of iOS) to convert a place
+  name you typed, or the centre coordinate of a group of photos, into a place label. This request goes
+  to Apple and is governed by Apple's privacy policy. It is not sent to us. The App never asks for
+  your device's live location.
+</p>
+
+<h2>4. Sharing and printing, only when you choose</h2>
+<p>
+  If you share a creation or choose a print service, the App hands your file to the iOS share sheet
+  or opens the print service's website or app, only after you tap and confirm. The App saves
+  print-ready images to an album in your Photo Library for that purpose. What happens next is governed
+  by the service you choose. The App keeps a local log on your device of what you shared, so you can
+  review it.
+</p>
+
+<h2>5. Data stored on your device</h2>
+<p>
+  The App stores settings and small amounts of data on your device only, for example: cumulative
+  space saved and items deleted, items you marked "Looks Fine", a library index used to speed up
+  search, the People face index and names, your preferences, the local "shared" log, and local usage counters used to tune the App's
+  features. This data is never uploaded and is not shared with anyone. Deleting the App removes it.
+</p>
+
+<h2>6. What we do not do</h2>
 <ul>
-  <li><strong>spaceSaved</strong> – cumulative bytes freed (integer)</li>
-  <li><strong>itemsDeleted</strong> – cumulative number of items deleted (integer)</li>
-  <li><strong>dismissedIDs</strong> – list of asset identifiers you marked as "Looks Fine"
-      so they are hidden from future scans</li>
-</ul>
-<p>
-  This data never leaves your device and is not shared with anyone.
-  You can clear it by deleting the App.
-</p>
-
-<h2>3. Data We Do NOT Collect</h2>
-<ul>
-  <li>No account or login is required</li>
-  <li>No analytics or crash reporting SDKs are used</li>
-  <li>No advertising identifiers are collected</li>
-  <li>No network requests are made — the App works entirely offline</li>
-  <li>No photos, videos, or thumbnails are uploaded anywhere</li>
+  <li>No account or login is required.</li>
+  <li>No advertising and no advertising identifiers.</li>
+  <li>No tracking, and no data sold or shared with data brokers.</li>
+  <li>No analytics or crash-reporting SDKs and no third-party SDKs.</li>
+  <li>The App works offline, except for the one-time search model download described above.</li>
 </ul>
 
-<h2>4. Third-Party SDKs</h2>
+<h2>7. Children's privacy</h2>
 <p>
-  The App does not include any third-party SDKs. It uses only Apple's
-  first-party frameworks: SwiftUI, Photos, Vision, Foundation, and UIKit.
+  The App is rated 4+ and does not knowingly collect information from children under 13. It has no
+  social features and no user accounts.
 </p>
 
-<h2>5. Children's Privacy</h2>
+<h2>8. Changes to this policy</h2>
 <p>
-  The App is rated 4+ and does not knowingly collect information from
-  children under 13. It contains no social features, no user accounts,
-  and no content that would be unsuitable for children.
+  If this policy changes materially, we will update the "Last updated" date above. If a future version
+  ever sends data off your device, this policy will say so before that version is released.
 </p>
 
-<h2>6. Changes to This Policy</h2>
-<p>
-  If this policy changes materially, we will update the "Last updated"
-  date above. Continued use of the App after changes constitutes acceptance
-  of the revised policy.
-</p>
-
-<h2>7. Contact</h2>
+<h2>9. Contact</h2>
 <p>
   Questions about this policy? Contact us at
   <a href="mailto:abhinav@abhinavmathur.net">abhinav@abhinavmathur.net</a>.
